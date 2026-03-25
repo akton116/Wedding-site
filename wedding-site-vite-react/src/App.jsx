@@ -25,8 +25,7 @@ const CONTACT = {
   phone: "541-662-2240",
 };
 const REGISTRIES = [
-  { name: "Amazon", url: "https://www.amazon.com/wedding/guest-view/2ORAWJ3E22MWY
-", note: "Household & kitchen" },
+  { name: "Amazon", url: "https://www.amazon.com/wedding/guest-view/2ORAWJ3E22MWY", note: "Household & kitchen" },
   { name: "Target", url: "https://target.com", note: "Home & linens" },
   { name: "Honeyfund", url: "https://honeyfund.com", note: "Honeymoon fund" },
 ];
